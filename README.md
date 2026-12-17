@@ -53,9 +53,46 @@ Full-stack engineer with 5+ years of experience designing and shipping complete 
 
 ## 🚀 Featured Projects
 
-<div align="center">
-<a href="https://github.com/Abhaysardhara?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Abhaysardhara&repo=Abhaysardhara&theme=tokyonight&hide_border=true" alt="Repo" /></a>
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📱 [ReviewReach](https://github.com/Abhaysardhara/merchant-review-app)
+AI-powered Google review generator for local businesses. Merchants create a QR code per branch; customers scan, rate, and get an AI-drafted review to post on Google Maps in under 30 seconds. Includes real-time merchant analytics and 25 languages.
+
+`React Native` `Expo` `TypeScript` `Firebase` `Gemini API` `Express.js`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎮 [JeoPardySocket](https://github.com/Abhaysardhara/JeoPardySocket) · [Live](https://jeopardysocket.onrender.com/)
+Real-time multiplayer Jeopardy game with isolated rooms for parallel sessions, three rounds, daily doubles and a final question.
+
+`Node.js` `Express` `Socket.io` `JavaScript`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 [Generative Chatbot API](https://github.com/Abhaysardhara/Generative-covid-chat-bot-api)
+Neural-network chatbot served over a REST API (GET and POST) that answers natural-language questions from a trained intent model.
+
+`Python` `TensorFlow/Keras` `NLTK` `REST API`
+
+</td>
+<td width="50%" valign="top">
+
+### ✏️ [Draw Anything](https://github.com/Abhaysardhara/Draw-Anything-Google-Chrome-Extension)
+Chrome extension to draw and write on top of any web page, with undo/redo, pen colours and widths, and a keyboard shortcut.
+
+`JavaScript` `p5.js` `Chrome Extension`
+
+</td>
+</tr>
+</table>
+
+More on my [repositories page](https://github.com/Abhaysardhara?tab=repositories).
 
 ## 🤝 Let's Connect
 
