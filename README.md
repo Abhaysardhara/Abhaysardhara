@@ -1,41 +1,69 @@
-<h2> Hello There <img src="https://github.com/Abhaysardhara/Abhaysardhara/blob/main/Hi.gif" width="30px"></h2>
+<div align="center">
 
-<img align="right" src="https://github.com/Abhaysardhara/Abhaysardhara/blob/main/Developer.gif" width='200'/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=2F81F7&center=true&vCenter=true&width=700&lines=Abhay+Sardhara;Full-Stack+Software+Engineer;Building+Scalable+Agentic+Systems" alt="Typing banner" />
 
-[![GitHub](https://img.shields.io/badge/SUPPORT%20AT-GITHUB-blue?style=for-the-badge&logo=github)](https://github.com/Abhaysardhara) 
-[![Linkedin](https://img.shields.io/badge/MY%20PROFILE-Linkedin-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abhaysardhara7675/) 
-[![Contact](https://img.shields.io/badge/CONTACT-GMAIL-yellow?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhaysardhara7675@gmail.com)
+**Software Engineering student at NIT Allahabad · Surat, India**
 
-I am Abhay Sardhara 🧔
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhaysardhara7675/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhaysardhara7675@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abhaysardhara)
+![Profile views](https://komarev.com/ghpvc/?username=Abhaysardhara&style=for-the-badge&color=2F81F7&label=PROFILE+VIEWS)
 
-I live in Surat, India and study software engineering at NIT Allahabad 🏫. I've been building for the web for over 2 years, and right now I'm focused on **scalable agentic solutions**: AI agents that plan, use tools, and get real work done reliably in production 🤖.
+</div>
 
-## 🔭 Currently
-- Designing and building **agentic systems** with LLMs, tool use, and multi-step workflows
-- Making them **scalable and reliable**: queues, caching, observability, and cost control
-- Shipping cross-platform mobile apps with **React Native**
+---
 
-## ⚡ Technologies
-Talk to me about
-- **AI / Agents:** LLM APIs, tool use, MCP, prompt design, RAG, Computer Vision with Python
-- **Front-end:** HTML, CSS, JavaScript, Bootstrap, React Native
-- **Back-end:** Node.js, Express.js, PHP
-- **Databases:** MongoDB, MySQL, Redis
-- **Libraries:** Socket.io, P5.js
-- **System design:** robust, full-stack, scalable architectures
-- **DSA:** C++ ❤️ and Python
+## 👨‍💻 About
 
-## 📊 GitHub stats
+Full-stack engineer who designs and ships complete products: **web, mobile, backend services, databases and AI-powered features**. Currently focused on **scalable agentic solutions**: LLM-driven agents that plan, call tools and complete multi-step work reliably in production.
 
-<h4 align="center">Top langs :smile:</h4>
+- 🤖 Building agentic systems: tool use, MCP, RAG, orchestration, evaluation
+- 📱 Shipping cross-platform mobile apps with React Native
+- 🏗️ Designing scalable architectures: queues, caching, observability, cost control
+- 🧮 Solving DSA problems in C++ and Python
 
-<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhaysardhara&langs_count=10&theme=tokyonight&layout=compact" alt="Abhaysardhara :: Top Langs" /></p>
+## 🧰 Tech Stack
 
-<h4 align="center">Profile stats :musical_keyboard:</h4>
+| Area | Technologies |
+|---|---|
+| **AI / Agents** | LLM APIs, Tool Use, MCP, RAG, Prompt Engineering, Computer Vision (Python) |
+| **Frontend** | JavaScript, TypeScript, HTML5, CSS3, Bootstrap |
+| **Mobile** | React Native, Expo |
+| **Backend** | Node.js, Express.js, PHP, REST APIs, WebSockets (Socket.io) |
+| **Databases** | MongoDB, MySQL, Redis |
+| **Languages** | C++, Python, JavaScript, TypeScript, PHP |
+| **Practices** | System Design, RDBMS Design, Git, CI/CD |
 
-<p align="center">
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=Abhaysardhara&show_icons=true&theme=radical" alt="Abhaysardhara">
+<p>
+<img src="https://skillicons.dev/icons?i=js,ts,html,css,bootstrap,react,nodejs,express,php,mongodb,mysql,redis,python,cpp,git,github,figma&perline=9" alt="Skills" />
 </p>
 
-## 🚀 Projects
-- 💬 Ask me about anything and everything.
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Abhaysardhara&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhaysardhara&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=Abhaysardhara&theme=tokyonight&hide_border=true" alt="Streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhaysardhara&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+
+</div>
+
+## 🚀 Featured Projects
+
+<div align="center">
+<a href="https://github.com/Abhaysardhara?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Abhaysardhara&repo=Abhaysardhara&theme=tokyonight&hide_border=true" alt="Repo" /></a>
+</div>
+
+## 🤝 Let's Connect
+
+I'm open to internships, full-time roles and collaborations in full-stack and AI/agent engineering.
+📫 **abhaysardhara7675@gmail.com** · [LinkedIn](https://www.linkedin.com/in/abhaysardhara7675/)
+
+<div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/Abhaysardhara/Abhaysardhara/output/github-contribution-grid-snake-dark.svg)
+
+</div>
