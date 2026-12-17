@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=2F81F7&center=true&vCenter=true&width=700&lines=Abhay+Sardhara;Full-Stack+Software+Engineer;Building+Scalable+Agentic+Systems" alt="Typing banner" />
 
-**Software Engineering student at NIT Allahabad · Surat, India**
+**Full-Stack Software Engineer · 5+ years of experience · Surat, India**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhaysardhara7675/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhaysardhara7675@gmail.com)
@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About
 
-Full-stack engineer who designs and ships complete products: **web, mobile, backend services, databases and AI-powered features**. Currently focused on **scalable agentic solutions**: LLM-driven agents that plan, call tools and complete multi-step work reliably in production.
+Full-stack engineer with 5+ years of experience designing and shipping complete products: **web, mobile, backend services, databases and AI-powered features**. Currently focused on **scalable agentic solutions**: LLM-driven agents that plan, call tools and complete multi-step work reliably in production.
 
 - 🤖 Building agentic systems: tool use, MCP, RAG, orchestration, evaluation
 - 📱 Shipping cross-platform mobile apps with React Native
@@ -59,7 +59,7 @@ Full-stack engineer who designs and ships complete products: **web, mobile, back
 
 ## 🤝 Let's Connect
 
-I'm open to internships, full-time roles and collaborations in full-stack and AI/agent engineering.
+I'm open to senior full-stack and AI/agent engineering roles, and to collaborations.
 📫 **abhaysardhara7675@gmail.com** · [LinkedIn](https://www.linkedin.com/in/abhaysardhara7675/)
 
 <div align="center">
